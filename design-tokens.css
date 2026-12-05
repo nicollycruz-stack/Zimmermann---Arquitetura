@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap');
+
+/* Identidade visual — Zimmermann Arquitetura & Interiores */
+:root {
+  --color-bg: #F5F1E8;
+  --color-surface: #EAE2D7;
+  --color-ink: #34251F;
+  --color-ink-muted: #78675C;
+  --color-accent: #B59663;
+  --color-border: #D5C8B9;
+  --color-accent-contrast: #34251F;
+  --color-nude: #DED2C4;
+  --color-taupe: #756054;
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', Arial, sans-serif;
+  --radius-md: 0;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  --space-7: 56px;
+  --space-8: 64px;
+}

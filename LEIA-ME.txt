@@ -1,0 +1,15 @@
+ZIMMERMANN ARQUITETURA & INTERIORES — VERSÃO 8.0
+
+O que mudou:
+- Imagens agora revelam ao entrar na área central da tela e esmaecem novamente ao sair. O comportamento é reversível ao rolar para cima ou para baixo.
+- Em computadores, passar o mouse sobre as imagens ativa zoom mais perceptível, ajuste sutil de cor/luz e elevação mínima do quadro.
+- O movimento suave continua disponível e a opção Motion OFF desativa os efeitos.
+- A preferência de movimento usa uma chave nova para que uma configuração OFF antiga não desative por engano as novas animações.
+
+Como abrir:
+1. Extraia o ZIP mantendo a pasta assets junto de index.html e design-tokens.css.
+2. Abra index.html no navegador.
+3. Role para cima e para baixo para ver as imagens aparecerem e desaparecerem suavemente.
+4. Em computador, passe o mouse sobre uma fotografia para ver o efeito de hover.
+
+As imagens são arquivos locais em assets/. Não renomeie nem mova essa pasta.
